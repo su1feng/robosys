@@ -1,0 +1,17 @@
+# Cloned upstream reference repositories (ignored from git upload)
+refs/
+
+# Local private background (never commit)
+background.md
+
+# Build & ROS2 colcon artifacts
+build/
+install/
+log/
+*.o
+*.a
+*.so
+*.pyc
+__pycache__/
+.vscode/
+.idea/
